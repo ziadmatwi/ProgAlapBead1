@@ -1,0 +1,14 @@
+C:\Users\Ziad\Documents\ELTE\ProgAlap\bead1\FagyosNapok\obj\Debug\net9.0\FagyosNapok.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ziad\Documents\ELTE\ProgAlap\bead1\FagyosNapok\obj\Debug\net9.0\FagyosNapok.AssemblyInfoInputs.cache
+C:\Users\Ziad\Documents\ELTE\ProgAlap\bead1\FagyosNapok\obj\Debug\net9.0\FagyosNapok.AssemblyInfo.cs
+C:\Users\Ziad\Documents\ELTE\ProgAlap\bead1\FagyosNapok\obj\Debug\net9.0\FagyosNapok.csproj.CoreCompileInputs.cache
+C:\Users\Ziad\Documents\ELTE\ProgAlap\bead1\FagyosNapok\bin\Debug\net9.0\FagyosNapok.exe
+C:\Users\Ziad\Documents\ELTE\ProgAlap\bead1\FagyosNapok\bin\Debug\net9.0\FagyosNapok.deps.json
+C:\Users\Ziad\Documents\ELTE\ProgAlap\bead1\FagyosNapok\bin\Debug\net9.0\FagyosNapok.runtimeconfig.json
+C:\Users\Ziad\Documents\ELTE\ProgAlap\bead1\FagyosNapok\bin\Debug\net9.0\FagyosNapok.dll
+C:\Users\Ziad\Documents\ELTE\ProgAlap\bead1\FagyosNapok\bin\Debug\net9.0\FagyosNapok.pdb
+C:\Users\Ziad\Documents\ELTE\ProgAlap\bead1\FagyosNapok\obj\Debug\net9.0\FagyosNapok.dll
+C:\Users\Ziad\Documents\ELTE\ProgAlap\bead1\FagyosNapok\obj\Debug\net9.0\refint\FagyosNapok.dll
+C:\Users\Ziad\Documents\ELTE\ProgAlap\bead1\FagyosNapok\obj\Debug\net9.0\FagyosNapok.pdb
+C:\Users\Ziad\Documents\ELTE\ProgAlap\bead1\FagyosNapok\obj\Debug\net9.0\FagyosNapok.genruntimeconfig.cache
+C:\Users\Ziad\Documents\ELTE\ProgAlap\bead1\FagyosNapok\obj\Debug\net9.0\ref\FagyosNapok.dll
